@@ -1,7 +1,6 @@
 ![](https://flask.palletsprojects.com/en/1.1.x/_images/flask-logo.png)
 
 
-
 안녕하세요. 오늘 Wiki에서는 Python 기반 웹 개발 프레임워크(Framework)인 Flask에 대해서 간략하게 알아보겠습니다. 
 
 
@@ -44,7 +43,7 @@ Flask의 또 다른 장점으로는 template에 기반한 웹 프레임워크라
 먼저 모든 언어 공통 튜토리얼 'Hello, World'를 진행해보도록 하겠습니다. 
 
 
-'''python
+```python
 
 from flask import Flask
 app = Flask(__name__)
@@ -55,24 +54,45 @@ def hello_world():
 
 if __name__ == '__main__':
     app.run()
+```
 
-'''
+먼저 flask로부터 Flask 모듈을 호출한 뒤 app을 Flask 모듈로 호출합니다. 
 
-Flask tutorials
+그리고 그 아래에 Hello World를 반환(return)하는 데코레이션 함수를 정의합니다. 
 
-A “Hello world” application in flask
+적으로 스크립트를 실행했을 때 app을 실행하는 main문을 작성하면 완성입니다. 
 
-Using arguments in Flask
+완성된 코드를 실행시키기 위해서는 작성한 코드를 `server.py`로 저장하시고, 해당 파일이 있는 경로에서 아래와 같이 명령어를 실행시키시면 됩니다. 
 
-Intermediate to advanced Flask resources
+```bash
 
-Open source Flask example projects
+python server.py
 
-Flask project templates
+```
 
-Open source code for learning Flask
+저는 아래 그림과 같이 Linux 터미널에서 실행시켰습니다. 
 
-Additional work
+![](https://i.ibb.co/b6R5F7S/Capture.jpg)
+
+
+
+실행시키시 터미널에 뜨는 경로로 접속하시면 아래와 같은 화면을 확인하실 수 있습니다. 
+
+![](https://i.ibb.co/Jxw4cg8/Capture2.jpg)
+
+
+이상 Flask에 대해서 Wiki를 마치도록 하겠습니다. ㅎㅎ 
+
+***
+참고 자료
+
+[1] https://www.fullstackpython.com/flask.html
+
+[2] https://pythonbasics.org/what-is-flask-python/
+
+[3] https://pymbook.readthedocs.io/en/latest/flask.html#:~:text=Flask%20is%20a%20web%20framework,application%20or%20a%20commercial%20website.
+
+
 
 
 
