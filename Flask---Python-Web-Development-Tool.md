@@ -1,5 +1,7 @@
 ![](https://flask.palletsprojects.com/en/1.1.x/_images/flask-logo.png)
 
+
+
 안녕하세요. 오늘 Wiki에서는 Python 기반 웹 개발 프레임워크(Framework)인 Flask에 대해서 간략하게 알아보겠습니다. 
 
 
