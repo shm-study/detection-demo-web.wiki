@@ -45,11 +45,11 @@ Flask의 또 다른 장점으로는 template에 기반한 웹 프레임워크라
 
 
 
-`from flask import Flask
-app = Flask(__name__)
-
-@app.route('/')
-def hello_world():
+`from flask import Flask`
+`app = Flask(__name__)`
+``
+`@app.route('/')`
+`def hello_world():
     return 'Hello World!'
 
 if __name__ == '__main__':
