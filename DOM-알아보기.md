@@ -36,7 +36,7 @@
 
 리신vs카타리나 (출처: [롤 인벤](http://lol.inven.co.kr/dataninfo/champion/detail.php?code=34) )
 
-![DOM%20%E1%84%8B%E1%85%A1%E1%86%AF%E1%84%8B%E1%85%A1%E1%84%87%E1%85%A9%E1%84%80%E1%85%B5%20008e0ec04fae42d2acd6269e11177f44/Untitled.png](DOM%20%E1%84%8B%E1%85%A1%E1%86%AF%E1%84%8B%E1%85%A1%E1%84%87%E1%85%A9%E1%84%80%E1%85%B5%20008e0ec04fae42d2acd6269e11177f44/Untitled.png)
+![](https://i.ytimg.com/vi/e6SleHuJjLo/maxresdefault.jpg)
 
 따라서 앞에서 설명드린 두 가지 개념을 합치면,  DOM은 구조화된 문서가 자신만의 속성을 가지고, 주체에 의하여 동작할 수 있도록 만들어주는 도구로 이해할 수 있습니다. 
 
