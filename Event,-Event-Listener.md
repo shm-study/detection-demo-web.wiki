@@ -97,7 +97,7 @@ element.addEventListener(event, function, useCapture)
 
 자 이제! 버튼을 누르면 아래와 같이 Hello World!가 알림창에 나타납니다! 
 
-![https://ibb.co/kHMbW2J)
+![https://i.ibb.co/Vj3nPYx/Untitled-1.png)
 
 오늘은 간단하게 event와 event listener에 대해서 알아보았습니다. 
 
