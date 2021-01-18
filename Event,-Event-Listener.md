@@ -63,7 +63,7 @@ event handler라고 말합니다.
 
 위에 작성된 코드를 웹브라우저로 실행하면 아래와 같은 화면을 보실 수 있습니다. 여기서 Try it 버튼을 눌러도 아무런 반응이 없습니다. 왜냐면 button에는 클릭이라는 event를 인식할 수 있는 event listener가 없기 때문입니다. 
 
-![https://s3-us-west-2.amazonaws.com/secure.notion-static.com/aaee5d52-0754-4197-8b03-db58043ff824/Untitled.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/aaee5d52-0754-4197-8b03-db58043ff824/Untitled.png)
+![](https://i.ibb.co/Vj3nPYx/Untitled-1.png)
 
 이벤트를 추가하는 방식은 아래와 같습니다. JavaScript에서 이벤트 리스너를 추가하는 method는 addEventListener입니다. 입력으로 event와 function을 받습니다. 오늘은 useCapture에 대해서는 다루지 않겠습니다. 
 
@@ -97,7 +97,7 @@ element.addEventListener(event, function, useCapture)
 
 자 이제! 버튼을 누르면 아래와 같이 Hello World!가 알림창에 나타납니다! 
 
-![](https://i.ibb.co/Vj3nPYx/Untitled-1.png)
+![](https://i.ibb.co/6P9CGF7/Untitled.png)
 
 오늘은 간단하게 event와 event listener에 대해서 알아보았습니다. 
 
