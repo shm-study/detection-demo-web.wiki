@@ -97,7 +97,7 @@ element.addEventListener(event, function, useCapture)
 
 자 이제! 버튼을 누르면 아래와 같이 Hello World!가 알림창에 나타납니다! 
 
-![https://www.notion.so/kimbh/Event-Event-Listener-4f6feeed8eee4835816a4d772a323227#50b42b0a26834b368c529e6d0aa0f79b)
+![https://ibb.co/kHMbW2J]
 
 오늘은 간단하게 event와 event listener에 대해서 알아보았습니다. 
 
